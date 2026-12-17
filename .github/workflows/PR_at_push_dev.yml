@@ -24,6 +24,7 @@ jobs:
         run: npm run test > test-logs.txt 2>&1
 
       - name: Upload test
+        if: always()
         uses: actions/upload-artifact@v6.0.0
         with:
           name: test_logs
